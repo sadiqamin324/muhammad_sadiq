@@ -17,12 +17,17 @@ I enjoy building scalable applications, REST APIs, database-driven systems, and 
 - **AI & LLM Tools:** ChatGPT, OpenAI API, LLMs, AI-assisted development tools
 - **Other:** REST APIs, ETL Pipelines, Database Optimization, Git, GitHub
 
+
 ### 💼 Professional Experience
 
-- Developed REST APIs and multi-step approval workflows.
-- Worked with Oracle and MSSQL databases.
-- Built reporting solutions using SQL views, functions, and window functions.
-- Developed database-driven features supporting daily business operations.
+- Developed REST APIs and backend features using Python, Django, and Django REST Framework.
+- Contributed to application architecture and code structuring for business modules.
+- Participated in database design, including table structures, relationships, and data integrity.
+- Designed and implemented multi-step approval workflows and business logic.
+- Worked on duplicate prevention and validation mechanisms for voucher generation.
+- Developed reporting solutions using Oracle and MSSQL, including SQL views, functions, and window functions.
+- Contributed to features supporting daily business operations.
+
 
 ### 🚀 Projects
 
